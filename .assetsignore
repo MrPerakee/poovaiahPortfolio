@@ -23,3 +23,6 @@ ether/ether.css
 ether/ether.js
 resume/resume-source.html
 .wrangler
+
+# local working files — never published
+_local

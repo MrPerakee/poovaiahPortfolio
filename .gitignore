@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 /raw/
 .wrangler/
+
+# local working files — archives, source masters, drafts (never published)
+_local/
+.claude/
+.mcp.json
